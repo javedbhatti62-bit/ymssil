@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-const siteUrl = "https://ymssil.com";
+const siteUrl = "https://www.yhssil.com";
 const socialImage =
   "https://images.pexels.com/photos/6129657/pexels-photo-6129657.jpeg?auto=compress&cs=tinysrgb&w=1200";
 
