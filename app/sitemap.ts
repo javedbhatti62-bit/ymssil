@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { divisions } from "@/data/divisions";
 
-const siteUrl = "https://ymssil.com";
+const siteUrl = "https://www.yhssil.com";
 const pages = [
   "",
   "/about",

@@ -10,7 +10,7 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://ymssil.com"),
+  metadataBase: new URL("https://www.yhssil.com"),
   alternates: { canonical: "/" },
   title: {
     default: "YOUNG’S | Healthcare & Scientific Solutions",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     title: "YOUNG’S | Advancing Health. Empowering Science.",
     description:
       "A connected approach to health and science from Young’s Healthcare & Scientific Solutions International Limited.",
-    url: "https://ymssil.com",
+    url: "https://www.yhssil.com",
     siteName: "YOUNG’S",
     locale: "en_US",
     type: "website",
